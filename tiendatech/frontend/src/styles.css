@@ -1,5 +1,0 @@
-/* minimal Tailwind-like reset to keep layout OK without full Tailwind */
-body { font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin: 0; }
-.container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
-a { color: inherit; text-decoration: none; }
-button { cursor: pointer; }
